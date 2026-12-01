@@ -1,4 +1,4 @@
-# Python
+﻿# Python
 .venv/
 __pycache__/
 *.py[cod]
@@ -6,8 +6,8 @@ __pycache__/
 .pytest_cache/
 
 # Local 1C connection config: never commit credentials.
-1c-agent.toml
-1c-agent.local.toml
+/1c-agent.toml
+/1c-agent.local.toml
 *.local.toml
 .env
 .env.*

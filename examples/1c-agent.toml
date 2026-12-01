@@ -1,0 +1,10 @@
+﻿# Пример конфигурации OneC Agent.
+# Скопируйте в 1c-agent.toml (файл в .gitignore) и заполните под свою базу.
+# Пароль не хранится в файле: используйте ONEC_PASSWORD.
+
+[onec]
+platform = "C:\\Program Files\\1cv8\\8.3.27.2214\\bin\\1cv8.exe"
+connection = "File=\"C:\\path\\to\\infobase\";"
+ib_name = "Укажите имя базы"
+user = ""
+workspace = "C:\\path\\to\\1c_dsh\\workspace"
