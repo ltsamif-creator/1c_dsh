@@ -1,0 +1,16 @@
+﻿# Add this entry to the top-level array in:
+#   %USERPROFILE%\.dsh\profiles\web\cordis.patch.yml
+# Then restart the DSH web server. Long 1C operations need a large tool timeout.
+- insert:
+    - id: mcp-onec
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: onec
+        transport: stdio
+        command: "C:\\path\\to\\1c_dsh\\.venv\\Scripts\\python.exe"
+        args: ["-m", "onec_agent", "mcp"]
+        cwd: "C:\\path\\to\\1c_dsh"
+        toolCallTimeoutMs: 86400000
+        env:
+          PYTHONUTF8: "1"
+          PYTHONIOENCODING: "utf-8"

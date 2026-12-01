@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local 1C connection config: never commit credentials.
+1c-agent.toml
+1c-agent.local.toml
+*.local.toml
+.env
+.env.*
+
+# Runtime workspace (infobase dumps, logs, metadata index, backups).
+workspace/*
+!workspace/.gitkeep
+
+# Local task workspace: tasks are kept on the machine, not in this repository.
+# The repository contains only the universal 1C connector.
+tasks/
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.swp
